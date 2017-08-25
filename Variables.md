@@ -1,0 +1,2 @@
+Variables are denoted by the regular expression `/:.*?:/`.
+All characters are allowed between the colons except a colon itself. Should a colon be used in the variable name, the token will be split off at the first matching colon. Variables currently store all values in the form of a Java Double floating point number (64 bit). If a variable has not yet been assigned, its value will default to zero.
